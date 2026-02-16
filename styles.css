@@ -77,6 +77,12 @@ footer {
 }
 
 @media screen and (max-width: 510px) {
+    .joe image {
+        max-width: 100%;
+        height: auto;
+        width: auto;
+    }
+    
     .box {
         width: 95%;
         padding: 15px 10px;
