@@ -75,3 +75,25 @@ footer {
     background-size: auto 100%;
     bottom: 0;
 }
+
+@media screen and (max-width: 510px) {
+    .box {
+        width: 95%;
+        padding: 15px 10px;
+    }
+    
+    .your-order {
+        border-spacing: 5px;
+        width: 100%;
+        font-size: 12px;
+    }
+    
+    .space {
+        padding-right: 20px;
+    }
+    
+    .your-order th,
+    .your-order td {
+        padding: 4px 2px;
+    }
+}
